@@ -1,0 +1,188 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #121212; /* خلفية داكنة ناعمة */
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ===== شريط التنقل السفلي ===== */
+.navbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #1b1b1b;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 2px solid #d32f2f; /* أحمر مستوحى من العلم */
+}
+
+.navbar a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.navbar a.active,
+.navbar a:hover {
+  color: #4caf50; /* أخضر عراقي */
+}
+
+/* ===== صفحة الروابط ===== */
+.links-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.link-button {
+  background-color: #1e1e1e;
+  color: #fff;
+  border: 2px solid #4caf50; /* أخضر */
+  border-radius: 12px;
+  padding: 14px 30px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.link-button:hover {
+  background-color: #d32f2f; /* أحمر عند التمرير */
+  color: #fff;
+  border-color: #d32f2f;
+}
+
+/* ===== صفحة البروفايل ===== */
+.profile-header {
+  position: relative;
+  width: 100%;
+  height: 220px;
+}
+
+/* البانر */
+.profile-banner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(to right, #d32f2f, #000, #4caf50);
+  background-size: cover;
+  background-position: center;
+  border-bottom: 3px solid #4caf50;
+}
+
+/* الصورة + النص */
+.profile-top {
+  position: absolute;
+  bottom: -40px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* الصورة الشخصية */
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #222;
+  border: 6px solid #d32f2f;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+/* النص يسار الصورة */
+.profile-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  color: #fff;
+  position: relative;
+  top: 25px;
+  right: -10px;
+}
+
+.username {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+  color: #4caf50; /* اسم المستخدم باللون الأخضر */
+}
+
+/* مربع العلم */
+.flag-box {
+  width: 28px;
+  height: 18px;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-left: 8px;
+  border: 1px solid #fff;
+}
+
+.flag-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* بقية المعلومات */
+.profile-info {
+  margin-top: -50px;
+  padding: 50px;
+  color: #ddd;
+  text-align: center;
+}
+
+/* مربعات السيرة / الانجازات / الاهداف */
+.about-me-box {
+  background-color: #1e1e1e;
+  color: #fff;
+  border-radius: 15px;
+  padding: 17px;
+  font-size: 15px;
+  text-align: right;
+  max-width: 1300px;
+  width: 90%;
+  line-height: 1.7;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: 0.3s;
+  margin-top: 25px;
+  border-left: 5px solid #4caf50;
+}
+
+.about-me-box h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  text-align: center;
+  color: #d32f2f;
+}
+
+/* للشاشات الكبيرة */
+@media (min-width: 1024px) {
+  .profile-avatar {
+    width: 100px;
+    height: 100px;
+  }
+
+  .about-me-box {
+    max-width: 1300px;
+    margin-top: 100px;
+  }
+}
